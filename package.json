@@ -6,6 +6,7 @@
   "author": "resend",
   "type": "module",
   "license": "MIT",
+  "packageManager": "pnpm@11.3.0",
   "engines": {
     "node": ">=22.18.0"
   },
